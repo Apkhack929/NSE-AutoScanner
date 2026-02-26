@@ -1,0 +1,31 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-02-25 23:59 +0000
+Stats: 0:00:36 elapsed; 0 hosts completed (0 up), 0 undergoing Script Pre-Scan
+NSE Timing: About 98.51% done; ETC: 23:59 (0:00:01 remaining)
+Pre-scan script results:
+|_http-robtex-shared-ns: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
+|_hostmap-robtex: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
+|_broadcast-networker-discover: ERROR: Script execution failed (use -d to debug)
+|_broadcast-wpad-discover: ERROR: Script execution failed (use -d to debug)
+| targets-asn: 
+|_  targets-asn.asn is a mandatory parameter
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0028s latency).
+All 100 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 100 closed tcp ports (conn-refused)
+
+Host script results:
+|_fcrdns: FAIL (No PTR record)
+| unusual-port: 
+|_  WARNING: this script depends on Nmap's service/version detection (-sV)
+| port-states: 
+|   tcp: 
+|_    closed: 7,9,13,21-23,25-26,37,53,79-81,88,106,110-111,113,119,135,139,143-144,179,199,389,427,443-445,465,513-515,543-544,548,554,587,631,646,873,990,993,995,1025-1029,1110,1433,1720,1723,1755,1900,2000-2001,2049,2121,2717,3000,3128,3306,3389,3986,4899,5000,5009,5051,5060,5101,5190,5357,5432,5631,5666,5800,5900,6000-6001,6646,7070,8000,8008-8009,8080-8081,8443,8888,9100,9999-10000,32768,49152-49157
+| dns-blacklist: 
+|   SPAM
+|     l2.apews.org - FAIL
+|     list.quorum.to - SPAM
+|     all.spamrats.com - FAIL
+|_    bl.nszones.com - SPAM
+
+Post-scan script results:
+Nmap done: 1 IP address (1 host up) scanned in 47.79 seconds
